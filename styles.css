@@ -1,0 +1,145 @@
+:root{
+  --primary:#3498db;
+  --secondary:#2980b9;
+  --accent:#e74c3c;
+  --light:#ecf0f1;
+  --dark:#2c3e50;
+  --text:#333;
+  --text-light:#7f8c8d;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif}
+html{scroll-behavior:smooth}
+body{line-height:1.6;color:var(--text);background-color:#f9f9f9}
+
+/* Container & section */
+.container{width:90%;max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:80px 0}
+.section-title{text-align:center;margin-bottom:50px;position:relative}
+.section-title h2{font-size:2.5rem;color:var(--primary);margin-bottom:15px}
+.section-title::after{content:'';position:absolute;width:80px;height:4px;background:var(--secondary);bottom:-10px;left:50%;transform:translateX(-50%)}
+
+/* Buttons */
+.btn{display:inline-block;padding:12px 30px;background:var(--primary);color:white;border:none;border-radius:5px;cursor:pointer;text-decoration:none;font-weight:600;transition:all .3s}
+.btn:hover{background:var(--secondary);transform:translateY(-3px);box-shadow:0 10px 20px rgba(0,0,0,0.1)}
+.btn-outline{background:transparent;border:2px solid white}
+.btn-outline:hover{background:white;color:var(--primary)}
+
+/* Header */
+header{background:white;box-shadow:0 2px 10px rgba(0,0,0,0.1);position:fixed;width:100%;top:0;z-index:1000}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-size:1.8rem;font-weight:700;color:var(--primary);text-decoration:none}
+.logo span{color:var(--secondary)}
+.nav-links{display:flex;list-style:none}
+.nav-links li{margin-left:30px}
+.nav-links a{text-decoration:none;color:var(--text);font-weight:500;transition:color .3s}
+.nav-links a:hover{color:var(--primary)}
+.menu-toggle{display:none;font-size:1.5rem;cursor:pointer}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:white;padding:150px 0 100px;text-align:center}
+.hero-content h1{font-size:3.5rem;margin-bottom:20px}
+.hero-content p{font-size:1.2rem;max-width:700px;margin:0 auto 30px;opacity:.9}
+.hero-btns{display:flex;justify-content:center;gap:15px}
+
+/* Courses */
+.courses{background:var(--light)}
+.courses-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px}
+.course-card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,.05);transition:transform .3s}
+.course-card:hover{transform:translateY(-10px)}
+.course-img{width:100%;height:200px;object-fit:cover}
+.course-content{padding:25px}
+.course-content h3{font-size:1.5rem;margin-bottom:15px;color:var(--dark)}
+.course-content p{margin-bottom:20px;color:var(--text-light)}
+.course-meta{display:flex;justify-content:space-between;margin-bottom:20px;font-size:.9rem;color:var(--text-light)}
+.course-price{font-size:1.5rem;font-weight:700;color:var(--primary);margin-bottom:20px}
+
+/* Benefits */
+.benefits-content{display:flex;align-items:center;gap:50px}
+.benefits-img{flex:1;border-radius:10px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+.benefits-img img{width:100%;height:auto;display:block}
+.benefits-text{flex:1}
+.benefits-text h3{font-size:1.8rem;margin-bottom:20px;color:var(--primary)}
+.benefits-text p{margin-bottom:20px;color:var(--text-light)}
+.benefit-list{list-style:none;margin:20px 0}
+.benefit-list li{margin-bottom:10px;padding-left:25px;position:relative}
+.benefit-list li:before{content:'✓';position:absolute;left:0;color:var(--primary);font-weight:bold}
+
+/* Teachers */
+.teachers{background:var(--light)}
+.teachers-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px}
+.teacher-card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,.05);text-align:center;transition:transform .3s}
+.teacher-card:hover{transform:translateY(-10px)}
+.teacher-img{width:100%;height:250px;object-fit:cover}
+.teacher-info{padding:20px}
+.teacher-info h3{font-size:1.3rem;margin-bottom:5px;color:var(--dark)}
+.teacher-info p{color:var(--text-light);margin-bottom:10px}
+
+/* Stats */
+.stats{background:linear-gradient(135deg,var(--dark) 0%,#34495e 100%);color:white;text-align:center}
+.stats-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px}
+.stat-item{padding:20px}
+.stat-number{font-size:3rem;font-weight:700;margin-bottom:10px;color:var(--primary)}
+.stat-text{font-size:1.2rem}
+
+/* Pricing */
+.pricing-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px}
+.pricing-card{background:white;border-radius:10px;padding:40px 30px;text-align:center;box-shadow:0 5px 15px rgba(0,0,0,.05);transition:transform .3s;position:relative}
+.pricing-card:hover{transform:translateY(-10px)}
+.pricing-card.popular{border:2px solid var(--primary);transform:scale(1.05)}
+.pricing-card.popular:hover{transform:scale(1.05) translateY(-10px)}
+.popular-badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--primary);color:white;padding:5px 20px;border-radius:20px;font-size:.9rem;font-weight:600}
+.pricing-header h3{font-size:1.5rem;margin-bottom:10px;color:var(--dark)}
+.price{font-size:3rem;font-weight:700;color:var(--primary);margin:20px 0}
+.price span{font-size:1rem;color:var(--text-light)}
+.pricing-features{list-style:none;margin:30px 0}
+.pricing-features li{margin-bottom:15px;padding-left:25px;position:relative;text-align:left}
+.pricing-features li:before{content:'✓';position:absolute;left:0;color:var(--primary);font-weight:bold}
+
+/* Contact */
+.contact-content{display:flex;gap:50px}
+.contact-info{flex:1}
+.contact-item{display:flex;align-items:flex-start;margin-bottom:30px}
+.contact-icon{font-size:1.5rem;color:var(--primary);margin-right:15px;margin-top:5px}
+.contact-form{flex:1}
+.form-group{margin-bottom:20px}
+.form-control{width:100%;padding:12px 15px;border:1px solid #ddd;border-radius:5px;font-size:1rem}
+textarea.form-control{min-height:150px;resize:vertical}
+
+/* Footer */
+footer{background:var(--dark);color:white;padding:50px 0 20px}
+.footer-content{display:flex;justify-content:space-between;margin-bottom:40px}
+.footer-logo{font-size:1.8rem;font-weight:700;margin-bottom:20px}
+.footer-links h4,.footer-social h4{font-size:1.2rem;margin-bottom:20px;position:relative}
+.footer-links h4::after,.footer-social h4::after{content:'';position:absolute;width:40px;height:3px;background:var(--primary);bottom:-8px;left:0}
+.footer-links ul{list-style:none}
+.footer-links li{margin-bottom:10px}
+.footer-links a{color:#bdc3c7;text-decoration:none;transition:color .3s}
+.footer-links a:hover{color:white}
+.social-icons{display:flex;gap:15px}
+.social-icons a{display:flex;align-items:center;justify-content:center;width:40px;height:40px;background:rgba(255,255,255,.1);border-radius:50%;color:white;text-decoration:none;transition:all .3s}
+.social-icons a:hover{background:var(--primary);transform:translateY(-5px)}
+.copyright{text-align:center;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);color:#bdc3c7;font-size:.9rem}
+
+/* Responsive */
+@media (max-width:992px){
+  .benefits-content,.contact-content{flex-direction:column}
+  .hero-content h1{font-size:2.8rem}
+  .pricing-card.popular{transform:scale(1)}
+  .pricing-card.popular:hover{transform:translateY(-10px)}
+}
+
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{position:fixed;top:70px;left:-100%;width:100%;flex-direction:column;background:white;text-align:center;transition:.3s;box-shadow:0 10px 10px rgba(0,0,0,.1);padding:20px 0}
+  .nav-links.active{left:0}
+  .nav-links li{margin:15px 0}
+  .hero-btns{flex-direction:column;align-items:center}
+  .hero-btns .btn{width:200px;margin-bottom:10px}
+  .footer-content{flex-direction:column;gap:30px}
+}
+
+@media (max-width:576px){
+  .section-title h2{font-size:2rem}
+  .hero-content h1{font-size:2.2rem}
+}
